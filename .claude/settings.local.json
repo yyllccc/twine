@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import twine; print\\(twine.__version__\\)\")",
+      "Bash(pip install:*)"
+    ]
+  }
+}

@@ -9,6 +9,7 @@
 
    changelog
    contributing
+   secure-publishing
    Code of Conduct <https://github.com/pypa/.github/blob/main/CODE_OF_CONDUCT.md>
    PyPI Project <https://pypi.org/project/twine/>
    GitHub Repository <https://github.com/pypa/twine>
