@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import sphinx; print\\(''sphinx'', sphinx.__version__\\)\")",
+      "Bash(python -c \"import sphinxcontrib.programoutput; print\\(''programoutput ok''\\)\")",
+      "Bash(python -c \"import twine; print\\(''twine importable''\\)\")",
+      "Bash(python -m tox --version)",
+      "Bash(echo \"=== security.rst long lines \\(>79, with content\\) ===\")",
+      "Read(//f/work/test/month6year2026/twine/length>79 { printf \"\"\"\"\"\"\"\"%d \\(%d\\): %s/**)",
+      "Bash(echo \"=== lines >79 ===\")",
+      "Read(//f/work/test/month6year2026/twine/length>79 { printf \"\"\"\"%d \\(%d\\): %s/**)",
+      "Read(//f/work/test/month6year2026/twine/NR>1 && length\\(prev\\)>0 && $0 ~ /^[-=^]+$/ && length\\($0\\) < length\\(prev\\) { printf \"\"\"\"L%d title\\(%d\\) > underline\\(%d\\): %s/**)",
+      "Bash(sed -n '6,16p' docs/index.rst)"
+    ]
+  }
+}

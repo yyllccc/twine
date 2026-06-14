@@ -7,6 +7,7 @@
    :hidden:
    :maxdepth: 3
 
+   security
    changelog
    contributing
    Code of Conduct <https://github.com/pypa/.github/blob/main/CODE_OF_CONDUCT.md>
